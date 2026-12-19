@@ -1,4 +1,4 @@
-"""Write an original kitchen perfumery recipe entry."""
+"""Write the original kitchen perfumery recipe entry to entry.txt."""
 
 from pathlib import Path
 
